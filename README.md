@@ -1,6 +1,6 @@
 # Threads Insights to BigQuery
 
-Two Cloud Run functions that automatically back up **Threads** post performance and account/follower data into **BigQuery**, so social teams can monitor results in **Looker Studio** without manually exporting data.
+Two Cloud Run functions that automatically back up **Threads** post performance and account/follower data into **BigQuery**, so social teams can monitor results in **Data Studio** without manually exporting data.
 
 The Threads API only exposes limited history, so storing the data daily in BigQuery also creates a long-term archive for trend analysis.
 
@@ -16,7 +16,7 @@ flowchart LR
     F2 -->|Threads API| T
     F1 --> BQ[(BigQuery)]
     F2 --> BQ
-    BQ --> L[Looker Studio dashboard]
+    BQ --> L[Data Studio dashboard]
 ```
 
 ## What each function does
