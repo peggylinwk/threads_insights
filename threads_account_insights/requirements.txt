@@ -1,0 +1,7 @@
+Flask
+requests
+pandas
+pandas-gbq
+google-cloud-bigquery
+pyarrow
+db-dtypes
