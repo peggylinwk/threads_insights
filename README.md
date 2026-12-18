@@ -55,7 +55,7 @@ gcloud run deploy threads-post-insights \
 Repeat for `threads_account_insights/` with `--function threads_insights_to_bigquery` (it does not need `TABLE_NAME` or `RETENTION_DAYS`).
 
 4. **Schedule**: create a Cloud Scheduler job that calls each function once a day, using a service account with the Cloud Run Invoker role.
-5. **Dashboard**: connect Looker Studio to the BigQuery tables.
+5. **Dashboard**: connect Data Studio to the BigQuery tables.
 
 ### Environment variables
 
