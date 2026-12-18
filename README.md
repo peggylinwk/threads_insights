@@ -72,7 +72,6 @@ See [`.env.example`](.env.example). Store `ACCESS_TOKEN` in **Secret Manager**, 
 - Both sync functions read the whole table, merge in pandas, then `replace` it. This is simple and fine for small accounts, but it gets slower and costlier as data grows, and a failure mid-write could lose data. A better approach is writing to a staging table and using BigQuery `MERGE`.
 - Follower demographics are overwritten each run, so there is no history. Appending with a snapshot date would allow trend analysis.
 - Per-post insights are fetched one request at a time, which may hit rate limits for very active accounts.
-- No automated tests yet.
 
 ## License
 
